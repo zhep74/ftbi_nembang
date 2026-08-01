@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Juri Penilaian FTBI SD 2026 - Cabang Nembang",
+  "description": "Aplikasi profesional penilai juri Festival Tunas Bahasa Ibu (FTBI) Sekolah Dasar tingkat Kecamatan untuk Cabang Lomba Nembang tahun 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
